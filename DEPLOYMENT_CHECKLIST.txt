@@ -1,0 +1,11 @@
+RENDER DEPLOYMENT CHECKLIST
+
+[ ] Push the project to a GitHub repository.
+[ ] In Render, select New Web Service and connect that repository.
+[ ] Environment: Python
+[ ] Build command: pip install -r requirements.txt
+[ ] Start command: gunicorn app:app
+[ ] Deploy successfully.
+[ ] Open the generated https://....onrender.com URL.
+[ ] Capture a screenshot showing the live URL and app response.
+[ ] Add the screenshot to this screenshots folder before submission.
